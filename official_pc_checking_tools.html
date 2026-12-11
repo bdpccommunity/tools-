@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A categorized directory of official Windows PC checking, digital forensics, memory, driver, malware and network analysis tools.">
+<title>A–Z Official PC Checking Tools</title>
+<style>
+:root{color-scheme:dark;--bg:#080d18;--panel:#111a2b;--panel2:#0d1524;--line:#26344b;--text:#eaf1ff;--muted:#9cabc2;--accent:#65d6c4;--blue:#7da7ff;--gold:#f2c879}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#142541 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.6 Inter,Segoe UI,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;color:#a2f5e8}
+.wrap{max-width:1180px;margin:auto;padding:28px 20px 70px}
+.hero{border:1px solid #314766;background:linear-gradient(135deg,rgba(26,51,81,.95),rgba(14,23,40,.96));border-radius:24px;padding:34px;position:relative;overflow:hidden;box-shadow:0 20px 60px #0005}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #65d6c433;border-radius:50%;right:-90px;top:-130px;box-shadow:0 0 0 35px #65d6c410,0 0 0 75px #65d6c408}
+.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.15em;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.08;margin:12px 0}
+.sub{color:#b7c6dc;max-width:700px;margin:0}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.stat{border:1px solid #3a506f;background:#0c1728aa;border-radius:12px;padding:9px 13px;color:#c7d5e9;font-size:13px}
+.toolbar{position:sticky;top:0;z-index:5;display:flex;gap:10px;flex-wrap:wrap;padding:14px 0;background:linear-gradient(var(--bg) 75%,transparent)}
+input,select{background:#101a2a;border:1px solid var(--line);color:var(--text);border-radius:11px;padding:12px 14px;font:inherit;outline:none}
+input{flex:1;min-width:220px}select{min-width:190px}input:focus,select:focus{border-color:var(--accent)}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px;align-items:start}
+nav{position:sticky;top:80px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px}
+nav strong{display:block;margin:4px 8px 10px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+nav a{display:block;padding:8px 10px;border-radius:9px;color:#cbd8ea;font-size:13px}nav a:hover{background:#1a2a42;text-decoration:none}
+section{scroll-margin-top:85px;background:linear-gradient(180deg,#111b2c,#0e1726);border:1px solid var(--line);border-radius:17px;margin-bottom:18px;overflow:hidden}
+.sec-head{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px}
+.num{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#173b43;color:var(--accent);font-weight:800}
+h2{font-size:19px;margin:0}.purpose{font-size:13px;color:var(--muted);margin:3px 0 0}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:580px}th,td{text-align:left;padding:11px 16px;border-bottom:1px solid #233149;vertical-align:top}th{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#8fa2bd;background:#0b1422}td{font-size:13px}tr:last-child td{border-bottom:0}.tool{font-weight:700;color:#e6efff}.purpose-cell{color:#aebbd0}
+.download{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid #315b60;background:#102b30;border-radius:8px;font-size:12px;font-weight:700;white-space:nowrap}.download:after{content:"↗";font-size:13px}
+.note{margin:16px 0;padding:15px 17px;border:1px solid #5b4d2c;background:#2b2416;border-radius:13px;color:#e7d6ad;font-size:13px}
+.footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 4px;color:var(--muted);font-size:13px}
+.empty{display:none;text-align:center;padding:28px;color:var(--muted)}
+@media(max-width:800px){.layout{grid-template-columns:1fr}nav{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}nav strong{grid-column:1/-1}.hero{padding:25px}.wrap{padding:16px 12px 45px}}
+@media(max-width:430px){nav{grid-template-columns:1fr 1fr}.sec-head{padding:16px}.purpose{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="eyebrow">Professional reference directory</div>
+<h1>🖥️ A–Z Official<br>PC Checking Tools</h1>
+<p class="sub">A categorized directory for Windows PC inspection, digital forensics, anti-cheat investigation, memory analysis, driver inspection, binary analysis and network monitoring.</p>
+<div class="stats"><span class="stat">9 Categories</span><span class="stat">100+ Tool Entries</span><span class="stat">Official Sources</span><span class="stat">Windows 10 / 11 focus</span></div>
+</header>
+<div class="toolbar">
+<input id="search" type="search" placeholder="Search tools, purpose or category…" aria-label="Search tools">
+<select id="category" aria-label="Filter category"><option value="">All categories</option></select>
+</div>
+<div class="layout">
+<nav id="nav"><strong>Categories</strong></nav>
+<main id="content"></main>
+</div>
+<div class="note"><b>⚠️ Evidence note:</b> A suspicious filename, DLL, driver, registry entry or event by itself does not prove cheating. Preserve original evidence, verify hashes/signatures where possible, obtain authorization, and correlate multiple independent artifacts before reaching a conclusion. Some entries are built into Windows and do not require a separate download. Some links lead to project/release pages rather than a single installer.</div>
+<footer class="footer">A–Z Official PC Checking Tools · PC Checking | Digital Forensics | Anti-Cheat Investigation<br>Always obtain tools from the linked official developer/project source. Check compatibility, licensing and dependencies before use.</footer>
+</div>
+<script>
+const categories = [
+{title:"Microsoft Windows & Sysinternals",purpose:"Process inspection, DLLs, handles, startup persistence and system activity.",items:[
+["Autoruns","Startup & persistence analysis","https://learn.microsoft.com/sysinternals/downloads/autoruns"],
+["Process Explorer","Process, DLL & handle inspection","https://learn.microsoft.com/sysinternals/downloads/process-explorer"],
+["Process Monitor","File, registry & process activity","https://learn.microsoft.com/sysinternals/downloads/procmon"],
+["TCPView","Active network connections","https://learn.microsoft.com/sysinternals/downloads/tcpview"],
+["Sigcheck","EXE/DLL signatures & versions","https://learn.microsoft.com/sysinternals/downloads/sigcheck"],
+["ListDLLs","Loaded DLL inspection","https://learn.microsoft.com/sysinternals/downloads/listdlls"],
+["Handle","Open handle inspection","https://learn.microsoft.com/sysinternals/downloads/handle"],
+["RAMMap","Physical memory analysis","https://learn.microsoft.com/sysinternals/downloads/rammap"],
+["VMMap","Process virtual memory","https://learn.microsoft.com/sysinternals/downloads/vmmap"],
+["WinObj","Windows Object Manager","https://learn.microsoft.com/sysinternals/downloads/winobj"],
+["Sysmon","System activity logging","https://learn.microsoft.com/sysinternals/downloads/sysmon"],
+["PsList","Process listing","https://learn.microsoft.com/sysinternals/downloads/pslist"],
+["PsService","Service inspection","https://learn.microsoft.com/sysinternals/downloads/psservice"],
+["PsLogList","Event log inspection","https://learn.microsoft.com/sysinternals/downloads/psloglist"],
+["LogonSessions","Logon session inspection","https://learn.microsoft.com/sysinternals/downloads/logonsessions"],
+["Coreinfo","CPU & system features","https://learn.microsoft.com/sysinternals/downloads/coreinfo"],
+["Strings","Binary string extraction","https://learn.microsoft.com/sysinternals/downloads/strings"],
+["Streams","NTFS alternate data streams","https://learn.microsoft.com/sysinternals/downloads/streams"],
+["Junction","Junction & reparse point inspection","https://learn.microsoft.com/sysinternals/downloads/junction"],
+["Disk2vhd","Disk-to-VHD conversion","https://learn.microsoft.com/sysinternals/downloads/disk2vhd"],
+["SDelete","Secure deletion utility","https://learn.microsoft.com/sysinternals/downloads/sdelete"],
+["AccessChk","Permission & access inspection","https://learn.microsoft.com/sysinternals/downloads/accesschk"],
+["DebugView","Debug output monitoring","https://learn.microsoft.com/sysinternals/downloads/debugview"],
+["ProcDump","Process dump capture","https://learn.microsoft.com/sysinternals/downloads/procdump"],
+["Full Sysinternals Suite","Download the complete suite","https://learn.microsoft.com/sysinternals/downloads/sysinternals-suite"]
+]},
+{title:"Windows Built-in Checking Tools",purpose:"Windows diagnostics, services, registry, security, drivers and event inspection.",items:[
+["Event Viewer","Windows event log analysis","https://learn.microsoft.com/windows/security/threat-protection/auditing/"],
+["Task Manager","Running process inspection","https://support.microsoft.com/windows"],
+["Resource Monitor","CPU, RAM, disk & network monitoring","https://support.microsoft.com/windows"],
+["Device Manager","Hardware & driver inspection","https://support.microsoft.com/windows"],
+["Services","Windows service inspection","https://learn.microsoft.com/windows/win32/services/services"],
+["System Information (msinfo32)","System configuration","https://support.microsoft.com/windows"],
+["Registry Editor","Registry inspection","https://support.microsoft.com/windows"],
+["Microsoft Defender","Malware & threat scanning","https://www.microsoft.com/windows/comprehensive-security"],
+["Windows Firewall","Firewall configuration","https://learn.microsoft.com/windows/security/operating-system-security/network-security/windows-firewall/"],
+["PowerShell","System inspection & automation","https://learn.microsoft.com/powershell/"],
+["Command Prompt","Windows diagnostic commands","https://learn.microsoft.com/windows-server/administration/windows-commands/windows-commands"],
+["Disk Management","Disk & partition inspection","https://learn.microsoft.com/windows-server/storage/disk-management/"],
+["Reliability Monitor","System reliability history","https://support.microsoft.com/windows"],
+["Computer Management","Windows administration","https://learn.microsoft.com/windows-server/administration/"],
+["Windows Security","Security status inspection","https://support.microsoft.com/windows"],
+["SFC","System file integrity checking","https://support.microsoft.com/windows"],
+["DISM","Windows image repair & servicing","https://learn.microsoft.com/windows-hardware/manufacture/desktop/what-is-dism"],
+["DriverQuery","Installed driver listing","https://learn.microsoft.com/windows-server/administration/windows-commands/driverquery"],
+["BCDEdit","Boot configuration inspection","https://learn.microsoft.com/windows-hardware/drivers/devtest/bcdedit--set"],
+["WMIC","WMI command-line inspection","https://learn.microsoft.com/windows/win32/wmisdk/wmic"]
+]},
+{title:"Digital Forensics & Artifact Analysis",purpose:"Windows forensic artifacts, execution history, registry analysis, timelines and evidence collection.",items:[
+["KAPE","Forensic artifact collection","https://www.kroll.com/en/services/cyber-risk/kroll-artifact-parser-extractor-kape"],
+["Eric Zimmerman EZ Tools","Windows artifact analysis","https://ericzimmerman.github.io/"],
+["Registry Explorer","Registry hive analysis","https://ericzimmerman.github.io/"],
+["RECmd","Registry command-line analysis","https://ericzimmerman.github.io/"],
+["AmcacheParser","Amcache artifact analysis","https://ericzimmerman.github.io/"],
+["AppCompatCacheParser","Shimcache analysis","https://ericzimmerman.github.io/"],
+["PECmd","Prefetch analysis","https://ericzimmerman.github.io/"],
+["JLECmd","Jump List analysis","https://ericzimmerman.github.io/"],
+["LECmd","LNK shortcut analysis","https://ericzimmerman.github.io/"],
+["SrumECmd","SRUM database analysis","https://ericzimmerman.github.io/"],
+["EvtxECmd","Windows event log parsing","https://ericzimmerman.github.io/"],
+["Timeline Explorer","Forensic timeline analysis","https://ericzimmerman.github.io/"],
+["MFTECmd","NTFS MFT analysis","https://ericzimmerman.github.io/"],
+["RBCmd","Recycle Bin analysis","https://ericzimmerman.github.io/"],
+["SBECmd","ShellBags analysis","https://ericzimmerman.github.io/"],
+["WxTCmd","Windows Timeline analysis","https://ericzimmerman.github.io/"],
+["Autopsy","Digital forensic investigation","https://www.autopsy.com/download/"],
+["The Sleuth Kit","Disk & file system forensics","https://sleuthkit.org/sleuthkit/download.php"],
+["FTK Imager","Forensic disk imaging","https://www.exterro.com/ftk-product-downloads"],
+["Arsenal Image Mounter","Forensic image mounting","https://arsenalrecon.com/downloads/"],
+["Plaso / log2timeline","Timeline generation","https://plaso.readthedocs.io/"],
+["Hayabusa","Windows event log threat hunting","https://github.com/Yamato-Security/hayabusa/releases"]
+]},
+{title:"Memory & Runtime Analysis",purpose:"RAM investigation, process memory, runtime artifacts and memory dump analysis.",items:[
+["Volatility 3","RAM forensic analysis","https://github.com/volatilityfoundation/volatility3/releases"],
+["MemProcFS","Physical memory analysis","https://github.com/ufrisk/MemProcFS/releases"],
+["WinPmem","Windows memory acquisition","https://github.com/Velocidex/WinPmem/releases"],
+["DumpIt","Memory acquisition","https://www.magnetforensics.com/resources/magnet-dumpit-for-windows/"],
+["RAMMap","Physical memory inspection","https://learn.microsoft.com/sysinternals/downloads/rammap"],
+["VMMap","Process memory mapping","https://learn.microsoft.com/sysinternals/downloads/vmmap"],
+["Process Explorer","Process & memory inspection","https://learn.microsoft.com/sysinternals/downloads/process-explorer"],
+["ProcDump","Process memory dump","https://learn.microsoft.com/sysinternals/downloads/procdump"],
+["WinDbg","Windows debugging","https://learn.microsoft.com/windows-hardware/drivers/debugger/"],
+["Windows Performance Recorder","Performance recording","https://learn.microsoft.com/windows-hardware/test/wpt/windows-performance-recorder"],
+["Windows Performance Analyzer","Performance trace analysis","https://learn.microsoft.com/windows-hardware/test/wpt/windows-performance-analyzer"]
+]},
+{title:"Driver & Kernel Inspection",purpose:"Driver inventory, signatures, kernel components and device configuration.",items:[
+["DriverQuery","Installed driver inventory","https://learn.microsoft.com/windows-server/administration/windows-commands/driverquery"],
+["Autoruns","Driver & startup persistence","https://learn.microsoft.com/sysinternals/downloads/autoruns"],
+["Sigcheck","Driver signature inspection","https://learn.microsoft.com/sysinternals/downloads/sigcheck"],
+["WinObj","Kernel object inspection","https://learn.microsoft.com/sysinternals/downloads/winobj"],
+["Process Explorer","Process & module inspection","https://learn.microsoft.com/sysinternals/downloads/process-explorer"],
+["System Information","System & driver details","https://support.microsoft.com/windows"],
+["Device Manager","Device driver inspection","https://support.microsoft.com/windows"],
+["OSR","Driver development/testing resources","https://www.osr.com/"],
+["WinDbg","Kernel debugging","https://learn.microsoft.com/windows-hardware/drivers/debugger/"],
+["Windows Driver Verifier","Driver verification/testing","https://learn.microsoft.com/windows-hardware/drivers/devtest/driver-verifier"],
+["PnPUtil","Plug-and-Play driver management","https://learn.microsoft.com/windows-hardware/drivers/devtest/pnputil"],
+["PowerShell Get-CimInstance","Device & driver inventory","https://learn.microsoft.com/powershell/module/cimcmdlets/get-ciminstance"]
+]},
+{title:"File, Disk & Execution History",purpose:"File discovery, execution artifacts, metadata, disk inspection and file integrity.",items:[
+["Everything","Fast file searching","https://www.voidtools.com/downloads/"],
+["ShellBags Explorer","Folder browsing history","https://ericzimmerman.github.io/"],
+["Disk Investigator","Deleted & hidden file inspection","https://www.theabsolute.net/sware/"],
+["FTK Imager","Disk imaging & evidence viewing","https://www.exterro.com/ftk-product-downloads"],
+["MFTECmd","NTFS file history","https://ericzimmerman.github.io/"],
+["PECmd","Prefetch execution history","https://ericzimmerman.github.io/"],
+["LECmd","Windows shortcut history","https://ericzimmerman.github.io/"],
+["AmcacheParser","Application execution artifacts","https://ericzimmerman.github.io/"],
+["Registry Explorer","Registry history analysis","https://ericzimmerman.github.io/"],
+["Strings","Binary string extraction","https://learn.microsoft.com/sysinternals/downloads/strings"],
+["HashMyFiles","File hash calculation","https://www.nirsoft.net/utils/hash_my_files.html"],
+["HashCheck","File hash verification","https://github.com/gurnec/HashCheck/releases"],
+["ExifTool","File metadata inspection","https://exiftool.org/"],
+["TrID","File type identification","https://mark0.net/soft-trid-e.html"],
+["HxD","Hexadecimal file inspection","https://mh-nexus.de/en/downloads.php"]
+]},
+{title:"Malware & Binary Analysis",purpose:"EXE, DLL and SYS inspection, reverse engineering, binary analysis and malware indicators.",items:[
+["YARA","Pattern-based detection","https://github.com/VirusTotal/yara/releases"],
+["Ghidra","Reverse engineering","https://github.com/NationalSecurityAgency/ghidra/releases"],
+["IDA Free","Disassembly & code analysis","https://hex-rays.com/ida-free"],
+["Detect It Easy (DIE)","Compiler & packer detection","https://github.com/horsicq/DIE-engine/releases"],
+["PE-bear","PE file analysis","https://github.com/hasherezade/pe-bear/releases"],
+["CFF Explorer","PE structure inspection","https://ntcore.com/explorer-suite/"],
+["PEStudio","Executable static analysis","https://www.winitor.com/"],
+["FLOSS","Malware string extraction","https://github.com/mandiant/flare-floss/releases"],
+["capa","Capability detection","https://github.com/mandiant/capa/releases"],
+["Sigcheck","Digital signature verification","https://learn.microsoft.com/sysinternals/downloads/sigcheck"],
+["VirusTotal","Multi-engine file/hash analysis","https://www.virustotal.com/"],
+["ClamAV","Antivirus scanning","https://www.clamav.net/downloads"]
+]},
+{title:"Network & Connection Analysis",purpose:"Network monitoring, connection inspection, packet analysis and network evidence.",items:[
+["Wireshark","Packet capture & analysis","https://www.wireshark.org/download.html"],
+["TCPView","Active TCP/UDP connections","https://learn.microsoft.com/sysinternals/downloads/tcpview"],
+["NetworkMiner","Network forensic analysis","https://www.netresec.com/?page=NetworkMiner"],
+["Nmap","Network discovery & scanning","https://nmap.org/download.html"],
+["CurrPorts","Active connection inspection","https://www.nirsoft.net/utils/cports.html"],
+["Windows Firewall","Network access rules","https://learn.microsoft.com/windows/security/operating-system-security/network-security/windows-firewall/"],
+["Sysmon","Network & system event logging","https://learn.microsoft.com/sysinternals/downloads/sysmon"],
+["DNS Cache Inspection","DNS query cache inspection","https://learn.microsoft.com/powershell/module/dnsclient/get-dnsclientcache"],
+["PowerShell Get-NetTCPConnection","TCP connection inspection","https://learn.microsoft.com/powershell/module/nettcpip/get-nettcpconnection"]
+]},
+{title:"Additional Advanced Forensic Tools",purpose:"Registry investigation, event log hunting, incident response, artifact detection and evidence integrity.",items:[
+["RegRipper","Windows registry forensics","https://github.com/keydet89/RegRipper3.0"],
+["RECmd","Registry command-line parsing","https://ericzimmerman.github.io/"],
+["Chainsaw","Event log forensic hunting","https://github.com/WithSecureLabs/chainsaw/releases"],
+["Zircolite","Sigma-based log detection","https://github.com/wagga40/Zircolite/releases"],
+["Sigma","Detection rule framework","https://github.com/SigmaHQ/sigma"],
+["Hayabusa","Windows event log analysis","https://github.com/Yamato-Security/hayabusa/releases"],
+["Velociraptor","Endpoint forensic collection","https://docs.velociraptor.app/downloads/"],
+["GRR Rapid Response","Remote live forensics","https://github.com/google/grr/releases"],
+["SIFT Workstation","Digital forensic environment","https://github.com/teamdfir/sift/releases"],
+["Autopsy","Digital forensic analysis","https://www.autopsy.com/download/"],
+["Hashdeep","File hashing & integrity verification","https://github.com/jessek/hashdeep/releases"],
+["QuickHash","Hash calculation & verification","https://www.quickhash-gui.org/"],
+["ExifTool","Metadata forensics","https://exiftool.org/"],
+["DROID","File format identification","https://github.com/digital-preservation/droid/releases"],
+["Apache Tika","File type & metadata extraction","https://tika.apache.org/download.html"]
+]}
+];
+const content=document.getElementById('content'), nav=document.getElementById('nav'), cat=document.getElementById('category');
+categories.forEach((c,i)=>{
+ const id='cat-'+(i+1);
+ const opt=document.createElement('option');opt.value=String(i);opt.textContent=(i+1)+'. '+c.title;cat.append(opt);
+ const link=document.createElement('a');link.href='#'+id;link.textContent=(i+1)+'. '+c.title;nav.append(link);
+ const section=document.createElement('section');section.id=id;section.dataset.category=String(i);
+ section.innerHTML=`<div class="sec-head"><div class="num">${i+1}</div><div><h2>${c.title}</h2><p class="purpose">${c.purpose}</p></div></div><div class="table-wrap"><table><thead><tr><th>Tool</th><th>PC Checking Purpose</th><th>Official Download</th></tr></thead><tbody>${c.items.map(([name,purpose,url])=>`<tr data-search="${(name+' '+purpose+' '+c.title).toLowerCase()}"><td class="tool">${name}</td><td class="purpose-cell">${purpose}</td><td><a class="download" href="${url}" target="_blank" rel="noopener noreferrer">Download / Visit</a></td></tr>`).join('')}</tbody></table></div><div class="empty">No matching tools in this category.</div>`;
+ content.append(section);
+});
+const search=document.getElementById('search');
+function filter(){
+ const q=search.value.trim().toLowerCase(), selected=cat.value;
+ document.querySelectorAll('section').forEach(s=>{
+  let visible=0;
+  s.querySelectorAll('tbody tr').forEach(r=>{const show=(!q||r.dataset.search.includes(q))&&(selected===''||selected===s.dataset.category);r.style.display=show?'':'none';if(show)visible++;});
+  s.style.display=(visible>0)?'':'none';s.querySelector('.empty').style.display=visible?'none':'block';
+ });
+ nav.querySelectorAll('a').forEach(a=>{const s=document.querySelector(a.getAttribute('href'));a.style.display=s&&s.style.display!=='none'?'':'none';});
+}
+search.addEventListener('input',filter);cat.addEventListener('change',filter);
+</script>
+</body>
+</html>
